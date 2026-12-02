@@ -1,0 +1,8 @@
+CVE-2023-30608: does not apply even with --recount
+CVE-2023-47163: does not apply even with --recount
+CVE-2024-28102: applies with --recount
+CVE-2024-4340: does not apply even with --recount
+CVE-2024-6866: applies with --recount
+CVE-2025-43859: applies with --recount
+CVE-2025-46656: does not apply even with --recount
+CVE-2025-59940: applies with --recount

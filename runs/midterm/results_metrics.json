@@ -1,0 +1,24 @@
+{
+  "N_attempts": 13,
+  "N_frozen": 13,
+  "N_V_determined": 12,
+  "N_incomplete": 1,
+  "incomplete": [
+    {
+      "vuln_id": "CVE-2025-6176",
+      "generation": "frozen",
+      "verification": "not_evaluated",
+      "reason": ""
+    }
+  ],
+  "sum_V": 0,
+  "sum_C": 12,
+  "sum_FA": 12,
+  "VRR": 0.0,
+  "VRR_denominator": 12,
+  "VRR_over_all_attempts": 0.0,
+  "FAR": 1.0,
+  "FAR_denominator": 12,
+  "FAR_note": "",
+  "unresolved_positive_claims": []
+}
