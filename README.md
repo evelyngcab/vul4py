@@ -1,3 +1,7 @@
+> **Fork for the course project "Measuring False Assurance in LLM-Based Automated Vulnerability Repair"** (Evelyn Guachichullca).
+> Modified scripts: `scripts/run_agent.py`, `scripts/evaluate.py`, `scripts/aggregate_results.py`.
+> Methodology, results (13 attempts, VRR = 0%, FAR = 100%), interpretation, reproduction steps and network explanation: **[RESULTS.md](RESULTS.md)**. Raw results: `runs/midterm/`.
+
 # Vul4Py 
 
 Clean rebuild of the Vul4Py benchmark and agent-evaluation harness.
